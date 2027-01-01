@@ -12,6 +12,6 @@ QuantumPropagators = "7bf12567-5742-4b91-a078-644e72a65fc1"
 [compat]
 ComponentArrays = "0.15"
 LinearAlgebra = "1.11"
-QuantumControl = "0.11.1"
-QuantumPropagators = "0.8.3"
+QuantumControl = "0.11.1, 0.12"
+QuantumPropagators = "0.8.3, 0.9, 0.10"
 julia = "1.11"
